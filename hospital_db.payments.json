@@ -1,0 +1,11 @@
+[{
+  "_id": {
+    "$oid": "6a097bdab67423c657c300cb"
+  },
+  "paymentId": 701,
+  "invoiceId": 1,
+  "amountPaid": 2000,
+  "paymentDate": "2026-05-20 10:15",
+  "paymentMethod": "Cash",
+  "status": "Paid"
+}]

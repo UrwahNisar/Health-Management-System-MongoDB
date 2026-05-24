@@ -1,0 +1,10 @@
+[{
+  "_id": {
+    "$oid": "6a097bdab67423c657c300c4"
+  },
+  "medicationId": 1,
+  "medicationName": "Aspirin",
+  "dosage": "100mg daily",
+  "prescriptionDate": "2026-05-20",
+  "patientId": 1
+}]

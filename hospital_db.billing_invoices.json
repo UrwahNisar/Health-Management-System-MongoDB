@@ -1,0 +1,10 @@
+[{
+  "_id": {
+    "$oid": "6a097bdab67423c657c300c5"
+  },
+  "invoiceId": 1,
+  "patientId": 1,
+  "dateAndTime": "2026-05-20 10:00",
+  "descriptionOfCharges": "Consultation fee",
+  "amount": 2500
+}]

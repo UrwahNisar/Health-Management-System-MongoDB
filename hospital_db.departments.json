@@ -1,0 +1,9 @@
+[{
+  "_id": {
+    "$oid": "6a097bdab67423c657c300c6"
+  },
+  "departmentId": 1,
+  "departmentName": "Cardiology Division",
+  "floor": 3,
+  "headDoctorId": 1
+}]

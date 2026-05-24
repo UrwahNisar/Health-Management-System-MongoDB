@@ -1,0 +1,13 @@
+[{
+  "_id": {
+    "$oid": "6a097bdab67423c657c300c1"
+  },
+  "patientId": 1,
+  "firstName": "Ali",
+  "lastName": "Hassan",
+  "dateOfBirth": "1990-05-15",
+  "gender": "M",
+  "contactInformation": "0311-9876543",
+  "insuranceInformation": "EFU Health",
+  "emergencyContact": "0333-1112222"
+}]

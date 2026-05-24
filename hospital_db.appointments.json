@@ -1,0 +1,11 @@
+[{
+  "_id": {
+    "$oid": "6a097bdab67423c657c300c2"
+  },
+  "appointmentId": 1,
+  "patientId": 1,
+  "doctorId": 1,
+  "appointmentDateTime": "2026-05-20 09:00",
+  "reason": "Chest pain",
+  "status": "Scheduled"
+}]

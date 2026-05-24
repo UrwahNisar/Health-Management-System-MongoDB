@@ -1,0 +1,12 @@
+[{
+  "_id": {
+    "$oid": "6a097bdab67423c657c300c3"
+  },
+  "recordId": 1,
+  "patientId": 1,
+  "dateOfVisit": "2026-05-20",
+  "diagnosis": "Hypertension",
+  "treatment": "Medication prescribed",
+  "testResults": "BP: 140/90",
+  "doctorsNotes": "Follow up in 2 weeks"
+}]

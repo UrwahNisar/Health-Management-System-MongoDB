@@ -1,0 +1,27 @@
+[{
+  "_id": {
+    "$oid": "6a097bdab67423c657c300c7"
+  },
+  "roomId": 101,
+  "roomType": "ICU",
+  "capacity": 2,
+  "status": "Available"
+},
+{
+  "_id": {
+    "$oid": "6a0a0ca1b67423c657c300cc"
+  },
+  "roomId": 102,
+  "roomType": "General Ward",
+  "capacity": 6,
+  "status": "Available"
+},
+{
+  "_id": {
+    "$oid": "6a0a0ca1b67423c657c300cd"
+  },
+  "roomId": 103,
+  "roomType": "Private",
+  "capacity": 1,
+  "status": "Available"
+}]

@@ -1,0 +1,30 @@
+[{
+  "_id": {
+    "$oid": "6a097bdab67423c657c300c0"
+  },
+  "doctorId": 1,
+  "firstName": "Ahmed",
+  "lastName": "Khan",
+  "specialization": "Cardiology",
+  "contactInformation": "0300-1234567"
+},
+{
+  "_id": {
+    "$oid": "6a097fddf6811e5b8bc087d5"
+  },
+  "doctorId": 43,
+  "firstName": "Shahid",
+  "lastName": "Anwar",
+  "specialization": "cardiology",
+  "contactInformation": "03465376854"
+},
+{
+  "_id": {
+    "$oid": "6a0a0ba7b05bc6787d74f1d9"
+  },
+  "doctorId": 2,
+  "firstName": "Sana",
+  "lastName": "Malik",
+  "specialization": "Pediatrics",
+  "contactInformation": "0321-9998887"
+}]
